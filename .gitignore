@@ -1,2 +1,10 @@
-data/
+docs/
+project1/
+data/*
+!data/.gitkeep
+outputs/*
+!outputs/.gitkeep
 __pycache__/
+.venv/
+.uv_cache/
+

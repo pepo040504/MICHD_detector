@@ -1,0 +1,42 @@
+{
+  "pipeline": "logistic_robust",
+  "model": "weight_reg_logistic_regression",
+  "model_params": {
+    "optimizer": "adam",
+    "max_iters": 50000,
+    "optimal_threshold": 0.71,
+    "lambda_": 1e-10,
+    "tol": 1e-6,
+    "patience": 100,
+    "clip_norm": 0,
+    "eps": 1e-8,
+    "beta1": 0.95,
+    "beta2": 0.9995,
+    "gamma": 0.04
+  },
+  "tuning": {
+    "grid": {
+      "model_params": {
+        "gamma": [0.04]
+      }
+    },
+    "metric": "f1",
+    "maximize": true,
+    "strategy": "kfold",
+    "folds": 4,
+    "top": 5
+  },
+  "data": {
+    "root": "data/dataset",
+    "train": "x_train.csv",
+    "train_labels": "y_train.csv",
+    "test": "x_test.csv"
+  },
+  "split": {
+    "seed": 42,
+    "validation_ratio": 0.2
+  },
+  "submission": {
+    "output_path": "outputs/best.csv"
+  }
+}

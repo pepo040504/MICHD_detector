@@ -1,0 +1,38 @@
+{
+  "pipeline": "svm_robust",
+  "model": "adam_svm",
+  "model_params": {
+    "batch_size": 512,
+    "lambda_": 0.0001,
+    "gamma_0": 0.014,
+    "beta1": 0.92,
+    "beta2": 0.995,
+    "max_epochs": 120,
+    "optimal_threshold": 0.9
+  },
+  "tuning": {
+    "grid": {
+      "model_params": {
+        "optimal_threshold": [0.9]
+      }
+    },
+    "metric": "f1",
+    "maximize": true,
+    "strategy": "holdout",
+    "folds": 4,
+    "top": 3
+  },
+  "data": {
+    "root": "data/dataset",
+    "train": "x_train.csv",
+    "train_labels": "y_train.csv",
+    "test": "x_test.csv"
+  },
+  "split": {
+    "seed": 42,
+    "validation_ratio": 0.2
+  },
+  "submission": {
+    "output_path": "outputs/submission.csv"
+  }
+}

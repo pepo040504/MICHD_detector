@@ -1,0 +1,72 @@
+# Sentinel codes derived from the BRFSS 2015 codebook.
+SINGLE_DIGIT_SENTINELS = {7.0, 8.0, 9.0}
+DOUBLE_DIGIT_SENTINELS = {77.0, 88.0, 99.0}
+TRIPLE_DIGIT_SENTINELS = {777.0, 888.0, 999.0}
+QUAD_DIGIT_SENTINELS = {7777.0, 8888.0, 9999.0}
+FIVE_DIGIT_SENTINELS = {77777.0, 88888.0, 99999.0}
+SIX_DIGIT_SENTINELS = {777777.0, 888888.0, 999999.0}
+SPECIAL_SENTINELS = {555.0, 666.0, 5555.0, 6666.0, 55555.0, 66666.0, 99900.0}
+ZERO_SENTINELS = {88.0, 888.0, 8888.0}
+DROP_METADATA_COLUMNS = {
+    "IDATE",
+    "IMONTH",
+    "IDAY",
+    "IYEAR",
+    "SEQNO",
+    "_PSU",
+    "_STSTR",
+    "_STRWT",
+    "_RAWRAKE",
+    "_WT2RAKE",
+    "_CLLCPWT",
+    "_LLCPWT",
+    "_DUALUSE",
+    "_DUALCOR",
+    "MSCODE",
+    "QSTVER",
+    "QSTLANG",
+}
+LIKELY_BINARY_FEATURES = {
+    "SEX",
+    "SMOKE100",
+    "EXERANY2",
+    "CVDSTRK3",
+    "CHCKIDNY",
+    "CHCSCNCR",
+    "CHCOCNCR",
+    "HAVARTH3",
+    "CHCCOPD1",
+    "DIABETE3",
+    "ADDEPEV2",
+    "HLTHPLN1",
+    "MEDCOST",
+    "DIFFWALK",
+    "DIFFDRES",
+    "DIFFALON",
+    "QLACTLM2",
+    "USEEQUIP",
+    "DECIDE",
+    "BLIND",
+    "ASTHMA3",
+    "ASTHNOW",
+    "PREGNANT",
+    "INSULIN",
+    "BPHIGH4",
+    "BPMEDS",
+    "TOLDHI2",
+    "BLOODCHO",
+    "CHOLCHK",
+    "DRNKANY5",
+    "SEATBELT",
+    "_RFHLTH",
+    "_HCVU651",
+    "_RFHYPE5",
+    "_RFCHOL",
+    "_RFBMI5",
+    "_TOTINDA",
+    "_RFSEAT2",
+    "_RFSEAT3",
+    "_FLSHOT6",
+    "_PNEUMO2",
+    "_AIDTST3",
+}
