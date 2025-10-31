@@ -24,8 +24,6 @@ def _logistic_baseline() -> FeaturePipeline:
             BaseCleanerStep(drop_missing_threshold=0.12),
             RoleInferenceStep(),
             ImputeStep(),
-            StandardizeStep(),
-            OneHotEncodingStep(max_cardinality=6, min_frequency=50, drop_original=True),
         ]
     )
 
