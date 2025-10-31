@@ -67,4 +67,5 @@ We used python version 3.12.10 and `numpy` version 2.3.4.
 3) Run
 Just activate the virtual environment and run `python run.py`
 
-The submission CSV file will be placed under `outputs/submission.csv`.
+The submission CSV file will be placed under `outputs/best.csv`. 
+Loading and processing the data as well as training the model takes some time so expect 5-10 minutes in total.
